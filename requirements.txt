@@ -1,0 +1,6 @@
+streamlit
+pandas
+pyspark
+matplotlib
+scikit-learn
+
